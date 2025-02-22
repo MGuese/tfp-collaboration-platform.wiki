@@ -57,3 +57,18 @@ Bei einem TFP-Shooting arbeiten alle Beteiligten kostenlos zusammen. Die Gegenle
 - Erprobung neuer kreativer Ideen
 - Netzwerken mit anderen Kreativen
 - Entwicklung der eigenen Fähigkeiten
+
+### Wirtschaftlicher Aspekt:
+
+Obwohl kein direktes Geld fließt, kann ein TFP-Shooting indirekt wertvoll sein:
+
+- Verbesserung der eigenen Portfolio-Qualität
+- Potentielle lukrative Aufträge durch besseres Portfolio
+- Mögliche indirekte Verdienste von mehreren hundert bis tausend Euro 0:4
+
+### Wichtige Hinweise:
+
+- TFP ist nicht gleichbedeutend mit kostenlos arbeiten
+- Alle Beteiligten sollten einen ähnlichen Qualitätsstandard haben
+- Die Zusammenarbeit sollte für beide Seiten von Wert sein
+- Eine schriftliche Vereinbarung über die Nutzung der Bilder ist empfehlenswert
