@@ -4,4 +4,4 @@ Kern Funktionen sollen sein:
 * Teilen der Bilder mit den Models
 * Die Möglichkeit für Models die Bilder zu bewerten
 * Bereistellen der Ergebnisse als Download
-* Erstellen eines Porfolios zum Präsentieren udn Referenzieren der Arbeit
+* Erstellen eines Porfolios zum Präsentieren und Referenzieren der Arbeit
