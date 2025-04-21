@@ -12,6 +12,8 @@ Root
       | - domain.authentification project files
     | - infrastructure.authentification (DB Schicht)
       | - infrastructure.authentification project files
+    | - tests.authentification (Tests pro Service)
+      | - tests.authentification project files
   | - service.usermanagment
     | - api.usermanagment(Einstiegspunkt für das FrontEnd)
       | - api.usermanagment project  files
@@ -19,6 +21,8 @@ Root
       | - domain.usermanagment project files
     | - infrastructure.usermanagment(DB Schicht)
       | - infrastructure.usermanagment project files
+    | - tests.authentification (Tests pro Service)
+      | - tests.authentification project files
   | - service....
     | - api....
 ```
