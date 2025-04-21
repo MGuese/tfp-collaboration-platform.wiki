@@ -72,3 +72,6 @@ Obwohl kein direktes Geld fließt, kann ein TFP-Shooting indirekt wertvoll sein:
 - Alle Beteiligten sollten einen ähnlichen Qualitätsstandard haben
 - Die Zusammenarbeit sollte für beide Seiten von Wert sein
 - Eine schriftliche Vereinbarung über die Nutzung der Bilder ist empfehlenswert
+
+Das Microboard für die Ablaufdiagramme:
+https://miro.com/app/board/uXjVIG5Vkh0=/?share_link_id=274656243791
